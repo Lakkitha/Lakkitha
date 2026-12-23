@@ -16,7 +16,7 @@ lakkitha = {
 ### ~/stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,ts,js,react,vite,tailwind,electron,java,flutter,dart,git&theme=dark">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Creact%2Cvite%2Ctailwind%2Celectron%2Cjava%2Cflutter%2Cdart%2Cgit&theme=dark">
   <img src="https://skillicons.dev/icons?i=python,ts,js,react,vite,tailwind,electron,java,flutter,dart,git&theme=light" alt="Tech stack: Python, TypeScript, JavaScript, React, Vite, Tailwind CSS, Electron, Java, Flutter, Dart, Git">
 </picture>
 

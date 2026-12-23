@@ -8,7 +8,7 @@
 ```python
 lakkitha = {
     "role":     "Software Engineering graduate, focused on AI/ML",
-    "building": "TODO: what you're working on right now",
+    "building": "ML projects, one new tool at a time",
     "open_to":  ["AI/ML roles", "collaboration"],
 }
 ```
